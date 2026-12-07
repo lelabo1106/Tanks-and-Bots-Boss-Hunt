@@ -1,0 +1,19 @@
+# Roblox place and model binaries may contain non-redistributable assets.
+*.rbxl
+*.rbxlx
+*.rbxm
+*.rbxmx
+*.rbxl.lock
+
+# Development machine and private QA outputs
+.env
+.env.*
+*.log
+*.dmp
+*.rbxl.autosave
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Personal interview notes
+/docs/technical-interview-preparation.md
